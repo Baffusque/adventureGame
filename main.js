@@ -86,7 +86,7 @@ function displayPage(scene, page) {
         let option = page.options[i];
 
         // color in the option box
-        const optionBox = scene.add.rectangle(40 + i * 130, 470, 110, 40, 0xb39c0e, 0)
+        const optionBox = scene.add.rectangle(40 + i * 130, 460, 110, 60, 0xb39c0e, 0)
         optionBox.strokeColor = 0xb39c0e;
         optionBox.strokeWeight = 2;
         optionBox.strokeAlpha = 1;
@@ -405,8 +405,8 @@ function fetchPage(page) {
             page: 24,
             narrative: 'Brigantony: MA CU LIU LIU LAU!',
             options: [
-                { option: 'Bonu va!', nextPage: 25 },
-                { option: 'Ma cu è ca ti puttau!', nextPage: 25 },
+                { option: 'Bonu va!', nextPage: 27 },
+                { option: 'Ma cu è ca ti puttau!', nextPage: 27 },
                 { option: 'Mi stuppai na Fanta!', nextPage: 25 },
 
             ]
@@ -416,9 +416,45 @@ function fetchPage(page) {
             page: 25,
             narrative: 'Niko Pandetta: Ma quali Fanta! Acqua acqua! A Fanta a stura ti fa vunchiari i stomichi!',
             options: [
-                { option: 'Cu spakkiu è chistu?', nextPage: 26 },
-                { option: 'Ma lei non era in carcere?', nextPage: 26 },
+                { option: 'Cu spakkiu è chistu?', nextPage: 34 },
+                { option: 'Ma lei non era in carcere?', nextPage: 36 },
                 { option: 'Viremu su pozzu manciari stasira', nextPage: 26 },
+
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 36,
+            narrative: 'Niko Pandetta: Pistone nelle Fendi maresciallo non ci prendi!',
+            options: [
+                { option: 'Ma alla fine vi ha presi ', nextPage: 34 },
+
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 37,
+            narrative: 'Niko Pandetta: Beh sì, alla fine mi hanno preso.',
+            options: [
+                { option: 'E si è fatto il carcere a Milano', nextPage: 38 },
+
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 38,
+            narrative: 'Niko Pandetta: Se vogliamo metterla così.',
+            options: [
+                { option: 'Non si preoccupi, non sono qui per giudicarla', nextPage: 39 },
+
+            ]
+        },
+{
+            character: 'Niko',
+            page: 39,
+            narrative: 'Niko Pandetta: Avrebbe due minuti per parlare di nostro Signore Gesù Cristo?.',
+            options: [
+                { option: 'Bonu va...Io vorrei mangiare', nextPage: 26 },
 
             ]
         },
@@ -427,14 +463,107 @@ function fetchPage(page) {
             page: 26,
             narrative: 'Niko Pandetta: Chiedo venia. Le auguro buon appetito',
             options: [
-                { option: 'Gentilissimo', nextPage: 27 },
+                { option: 'Gentilissimo', nextPage: 101 },
      
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 101,
+            narrative: 'THE END',
+            options: [
+                { option: 'Ricomincia', nextPage: 1 },
+     
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 34,
+            narrative: 'Niko Pandetta: Mi chiamo Niko Pandetta, molto lieto',
+            options: [
+                { option: 'Alfio Spitali, piacere', nextPage: 35 },
+     
+            ]
+        },
+        {
+            character: 'Niko',
+            page: 35,
+            narrative: 'Niko Pandetta: Di cosa si occupa nella vita?',
+            options: [
+                { option: 'In questo momento vorrei occuparmi del mio panino', nextPage: 26 },
+     
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 27,
+            narrative: 'Tu ci stoni a testa!',
+            options: [
+                { option: 'Iu ti fazzu a festa!', nextPage: 28 },
+                { option: 'Se mai lei ci stona a testa, Brigantony.', nextPage: 31 },
+
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 28,
+            narrative: 'SUGNU SIDDIATU',
+            options: [
+                { option: 'De tassi ca haiu pavatu', nextPage: 29 },
+                { option: 'Mi staiu siddiannu iu ora', nextPage: 28 },
+
+            ]
+        },
+         {
+            character: 'Brigantony',
+            page: 29,
+            narrative: 'TU SI MAMMALUCCU',
+            options: [
+                { option: 'Iu non sugnu tuccu', nextPage: 30 },
+                { option: 'Deve andare avanti per molto?', nextPage: 31 },
+
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 30,
+            narrative: 'MI STUPPAI NA FANTAAAAA',
+            options: [
+                { option: 'Signor Brigantony, io vorrei cenare stasera', nextPage: 31 },
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 31,
+            narrative: 'Mi ero lasciato prendere la mano.',
+            options: [
+                { option: 'Capisco.', nextPage: 32 },
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 32,
+            narrative: 'La lascio al suo panino, sennò si raffredda.',
+            options: [
+                { option: 'Addivintau comu u ghiacciu ormai', nextPage: 100 },
+                { option: 'Grazie per le canzoni che scrive, in un certo senso.', nextPage: 100 },
+
+            ]
+        },
+        {
+            character: 'Brigantony',
+            page: 33,
+            narrative: 'Lei non conosce le mie canzoni?',
+            options: [
+                { option: 'Io vorrei solo mangiare, se possibile.', nextPage: 32 },
+                { option: 'Lei non conosce le mie tumpulate?', nextPage: 32 },
+
             ]
         },
             {
             character: 'Brigantony',
-            page: 27,
-            narrative: 'THE END',
+            page: 100,
+            narrative: 'THE END (e buona cena)',
             options: [
                 { option: 'Ricomincia', nextPage: 1 },
      

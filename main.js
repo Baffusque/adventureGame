@@ -510,7 +510,7 @@ function fetchPage(page) {
             narrative: 'SUGNU SIDDIATU',
             options: [
                 { option: 'De tassi ca haiu pavatu', nextPage: 29 },
-                { option: 'Mi staiu siddiannu iu ora', nextPage: 28 },
+                { option: 'Mi staiu siddiannu iu ora', nextPage: 31 },
 
             ]
         },
